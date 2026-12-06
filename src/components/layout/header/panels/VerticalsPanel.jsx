@@ -1,10 +1,11 @@
+import { Button } from '@/components/ui/Button'
 import {
   IconCreditCard,
   IconCalendarCheck,
   IconChartBar,
   IconFileText,
   IconCashBanknote,
-  IconChevronRight,
+  IconExternalLink,
 } from '@tabler/icons-react'
 
 const products = [
@@ -149,12 +150,24 @@ export default function VerticalsPanel() {
               What is Revenue Automation?
             </span>
           </span>
-          <span className="panel-cta">
+          {/* <span className="panel-cta">
             <span className="panel-cta-icon">
               <IconChevronRight className="size-3" />
             </span>
             Read more
-          </span>
+          </span> */}
+
+          <Button
+            as="a"
+            href="https://example.com"
+            target="_blank"
+            rel="noreferrer"
+            variant="link"
+            rightIcon={<IconExternalLink stroke="1.75" />}
+            iconMotion="external"
+          >
+            Read the docs
+          </Button>
         </a>
       </div>
 

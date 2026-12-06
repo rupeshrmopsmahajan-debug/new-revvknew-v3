@@ -1,3 +1,5 @@
+import { Button } from '@/components/ui/Button'
+
 const columns = [
   {
     title: 'Sales',
@@ -83,7 +85,11 @@ export default function ExpertisePanel() {
         <p className="panel-media-title">
           Billdr Secures $3.2M to Power the AI Future of Construction
         </p>
-        <span className="btn btn-primary mt-4 w-full">Try it out</span>
+        {/* <span className="btn btn-primary mt-4 w-full">Try it out</span> */}
+
+        <Button fullWidth size="lg" className="mt-4">
+          Try it out
+        </Button>
       </a>
     </div>
   )

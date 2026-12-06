@@ -1,5 +1,5 @@
 import { IconArrowNarrowRight } from '@tabler/icons-react'
-import { Reveal } from '@/components/ui/reveal'
+import { Reveal } from '../ui/Reveal'
 
 function Tags({ children }) {
   if (!children) return null

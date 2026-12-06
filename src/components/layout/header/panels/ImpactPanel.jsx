@@ -1,4 +1,5 @@
-import { IconArrowUpRight, IconChevronRight } from '@tabler/icons-react'
+import { Button } from '@/components/ui/Button'
+import { IconArrowUpRight, IconExternalLink } from '@tabler/icons-react'
 
 const explore = [
   { label: 'Webinars', desc: 'Sessions with Tabs and industry experts', href: '#' },
@@ -42,6 +43,7 @@ function ExploreLink({ label, desc, href, external }) {
             <IconArrowUpRight className="size-3 text-muted-foreground transition-all duration-200 group-hover:-translate-y-0.5 group-hover:text-foreground motion-reduce:transform-none" />
           )}
         </span>
+
         <span className="panel-desc">{desc}</span>
       </span>
     </a>
@@ -56,12 +58,6 @@ function UpdateCard({ title, desc, href, image }) {
 
       <p className="panel-media-title">{title}</p>
       <p className="panel-media-desc">{desc}</p>
-      <span className="panel-media-cta">
-        Read more
-        <span className="panel-media-cta-icon">
-          <IconChevronRight className="size-3" />
-        </span>
-      </span>
     </a>
   )
 }
@@ -78,10 +74,18 @@ export default function ImpactPanel() {
         <p className="panel-card-title mt-5">Resource Center</p>
         <p className="panel-card-desc">Learn how modern, intelligent billing works</p>
 
-        <span className="panel-cta mt-4">
+        <Button
+          as="a"
+          href="https://example.com"
+          target="_blank"
+          rel="noreferrer"
+          variant="link"
+          rightIcon={<IconExternalLink stroke="1.75" />}
+          iconMotion="external"
+          className="mt-4"
+        >
           Explore resources
-          <IconChevronRight className="size-3" />
-        </span>
+        </Button>
       </a>
 
       {/* Explore links */}

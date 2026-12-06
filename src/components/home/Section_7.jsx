@@ -304,8 +304,20 @@ const MAP_SVG = new DottedMap({ height: 100, grid: 'diagonal' })
 // All locations are equal. `label` sets where the name sits so Pune and Dubai don't overlap.
 const LOCATIONS = [
   { country: 'India', city: 'Pune', lat: 18.5204, lng: 73.8567, label: 'below' },
-  { country: 'United States', city: 'New York', lat: 40.7128, lng: -74.006, label: 'above' },
-  { country: 'United Kingdom', city: 'London', lat: 51.5074, lng: -0.1278, label: 'above' },
+  {
+    country: 'United States',
+    city: 'New York',
+    lat: 40.7128,
+    lng: -74.006,
+    label: 'above',
+  },
+  {
+    country: 'United Kingdom',
+    city: 'London',
+    lat: 51.5074,
+    lng: -0.1278,
+    label: 'above',
+  },
   { country: 'UAE', city: 'Dubai', lat: 25.2048, lng: 55.2708, label: 'above' },
   { country: 'Philippines', city: 'Manila', lat: 14.6042, lng: 120.9822, label: 'above' },
 ]

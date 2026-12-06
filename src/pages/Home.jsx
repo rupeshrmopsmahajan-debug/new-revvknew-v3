@@ -7,11 +7,13 @@ import { Section_6 } from '../components/home/Section_6'
 import { Section_7 } from '../components/home/Section_7'
 import { Section_9 } from '../components/home/Section_9'
 import { Section_10 } from '../components/home/Section_10'
-import { CtaBanner } from '../components/ui/CtaBanner';
+import { CtaBanner } from '../components/ui/CtaBanner'
+import ButtonPreview from '@/components/home/ButtonPreview'
 
 export function Home() {
   return (
     <>
+      <ButtonPreview />
       <Hero />
       <Section_2 />
       <Section_7 />
@@ -21,7 +23,7 @@ export function Home() {
       <Section_3 />
       <Section_6 />
       <Section_10 />
-       <CtaBanner />
+      <CtaBanner />
     </>
   )
 }
